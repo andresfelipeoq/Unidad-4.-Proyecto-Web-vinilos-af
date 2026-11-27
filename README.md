@@ -2,7 +2,7 @@
 
 Tienda web de discos de vinilo de rock clásico, hecha con **HTML, CSS y JavaScript puros** (sin librerías ni frameworks).
 
-🔗 **Ver en línea:** https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/
+🔗 **Ver en línea:** https://andresfelipeoq.github.io/Unidad-4.-Proyecto-Web-vinilos-af/
 
 ## Qué incluye
 
@@ -42,10 +42,4 @@ El `id` no se puede repetir. `c1` y `c2` son los colores de la portada.
 | `style.css` | Variables, Grid, Flexbox, animaciones, transiciones, responsive |
 | `script.js` | Arreglos de objetos, DOM, eventos, `find`/`filter`, `localStorage` |
 
-## ¿Y una base de datos (SQL)?
 
-Esta versión no usa SQL porque GitHub Pages solo publica páginas estáticas. Para guardar discos, usuarios o pedidos reales se necesita un **servidor** (por ejemplo Node.js + MySQL/PostgreSQL), que sería la siguiente etapa del proyecto.
-
-## Autor
-
-Nombre del estudiante o docente · Curso de Programación Web
