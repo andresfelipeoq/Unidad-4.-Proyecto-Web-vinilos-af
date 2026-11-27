@@ -1,4 +1,4 @@
-# 🎸 Vinilos AF
+# Vinilos AF
 
 Tienda web de discos de vinilo de rock clásico, hecha con **HTML, CSS y JavaScript puros** (sin librerías ni frameworks).
 
